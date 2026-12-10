@@ -27,7 +27,7 @@ version = "0.9.0"
 [workspace.dependencies]
 actix-service = "2"
 actix-http = "3"
-actix-web = "4.12"
+actix-web = { version = "4.12", default-features = false }
 actix-web-grants = "4"
 actix-web-lab = "0.24"
 assert-json-diff = "2.0.2"
