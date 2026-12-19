@@ -38,7 +38,7 @@ pub struct App<T> {
 }
 
 /// Build config to pass to `build_with` function,
-/// This enable exposing the generated openapi specification through [Swagger UI](https://swagger.io/tools/swagger-ui/) and/or [RapiDoc](https://rapidocweb.com/) based on the activated features
+/// This enable exposing the generated openapi specification through [Swagger UI](https://swagger.io/tools/swagger-ui/) and/or [RapiDoc](https://rapidocui.com/) based on the activated features
 /// and provided parameters.
 ///
 /// ```rust,ignore

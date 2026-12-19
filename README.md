@@ -31,7 +31,7 @@ to [paperclip](https://github.com/paperclip-rs/paperclip).
   with [`Schema`](https://docs.rs/schemars/latest/schemars/schema/enum.Schema.html) based
   on [schemars](https://github.com/GREsau/schemars) definition
 - [`apistos-plugins`](./apistos-plugins): traits and utilities to extend apistos
-- [`apistos-rapidoc`](./apistos-rapidoc): bridge between Apistos and [RapiDoc](https://rapidocweb.com/) for actix.
+- [`apistos-rapidoc`](./apistos-rapidoc): bridge between Apistos and [RapiDoc](https://rapidocui.com/) for actix.
 - [`apistos-plugins`](./apistos-redoc): bridge between Apistos and [Redoc](https://redocly.com/redoc/) for actix.
 - [`apistos-scalar`](./apistos-scalar): bridge between Apistos and [Scalar](https://scalar.com/) for actix.
 - [`apistos-shuttle`](./apistos-shuttle): allows you to run an actix-web server documented with Apistos
