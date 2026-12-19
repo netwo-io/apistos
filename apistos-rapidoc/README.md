@@ -16,7 +16,7 @@
 
 [Deps Status]: https://deps.rs/crate/apistos-rapidoc/latest/status.svg
 
-Bridge between Apistos and [RapiDoc](https://rapidocweb.com/) for actix.
+Bridge between Apistos and [RapiDoc](https://rapidocui.com/) for actix.
 
 This crate is exposed through Apistos `rapidoc` feature.
 

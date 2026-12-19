@@ -1,4 +1,4 @@
-//! This crate allow to expose the generated openapi specification through [RapiDoc](https://rapidocweb.com/).
+//! This crate allow to expose the generated openapi specification through [RapiDoc](https://rapidocui.com/).
 
 use apistos_plugins::ui::{UIPlugin, UIPluginConfig};
 
